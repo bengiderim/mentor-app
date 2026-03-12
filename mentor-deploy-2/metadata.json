@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Executive Function Mentor 2.1",
+  "description": "A step-by-step academic mentor designed to support neurodivergent learners by breaking tasks into manageable chunks, validating understanding, and monitoring stress levels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
